@@ -9,8 +9,10 @@ import (
 )
 
 func neighbours(p image.Point) [4]image.Point {
-	return [4]image.Point{p.Sub(image.Pt(0, 1)), p.Sub(image.Pt(1, 0)),
-		p.Add(image.Pt(1, 0)), p.Add(image.Pt(0, 1))}
+	return [4]image.Point{
+		p.Sub(image.Pt(0, 1)), p.Sub(image.Pt(1, 0)),
+		p.Add(image.Pt(1, 0)), p.Add(image.Pt(0, 1)),
+	}
 }
 
 func dijkstra(world map[image.Point]bool, source image.Point) (map[image.Point]int, map[image.Point]image.Point) {
@@ -87,7 +89,7 @@ func parse(input string) (map[image.Point]rune, image.Point) {
 }
 
 func solve(input string) (string, string) {
-	world, entrance := parse(input)
+	//world, entrance := parse(input)
 	return "", ""
 }
 
